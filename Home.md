@@ -1,6 +1,9 @@
 Welcome to the roxbury-forest-nexus wiki!
 
-gate
+# Special Projects
+
+Gate
+
 lights
 communications
 trailer

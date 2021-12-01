@@ -2,7 +2,7 @@ Welcome to the roxbury-forest-nexus wiki!
 
 # Special Projects
 
-Gate
+[Gate](https://github.com/setpixel/roxbury-forest-nexus/wiki/Gate)
 
 lights
 communications

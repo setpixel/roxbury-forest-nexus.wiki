@@ -2,6 +2,8 @@ Welcome to the roxbury-forest-nexus wiki!
 
 # Special Projects
 
+<img src="https://user-images.githubusercontent.com/441117/144343612-e1d1b00e-6710-45e2-99fe-ea92e29c2ed6.png" width="400">
+
 [Gate](https://github.com/setpixel/roxbury-forest-nexus/wiki/Gate) -
 Front driveway gate. 16' steel swivel gate with cement facade.
 

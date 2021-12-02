@@ -9,11 +9,10 @@ Front driveway gate. 16' steel swivel gate with cement facade.
 -
 Outdoor Pathway lights. Cement + Arcrylic light shade. Battery powered and remote controlled and addressable.
 
-[Bollard Lights](https://github.com/setpixel/roxbury-forest-nexus/wiki/Bollard_Lights)
--
-
 [Outdoor Communications](https://github.com/setpixel/roxbury-forest-nexus/wiki/Outdoor_Communications)
 -
+
+
 
 [Shipping Containers](https://github.com/setpixel/roxbury-forest-nexus/wiki/Shipping_Containers)
 -

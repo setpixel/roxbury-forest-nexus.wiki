@@ -1,0 +1,18 @@
+workshop
+    storage
+        cables
+        fasteners
+        mechanical
+
+    tools
+
+    station:
+        electronics:
+            soldering
+            power supply
+
+        photography
+            cameras
+            lights
+            rigging
+            
